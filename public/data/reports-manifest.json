@@ -1,5 +1,15 @@
 [
   {
+    "id": "report-1795982265998",
+    "title": "Palantir Technologies (PLTR): AI 플랫폼 경쟁 우위와 고밸류에이션 리스크 분석",
+    "ticker": "PLTR",
+    "market": "US",
+    "timestamp": "2026-11-29T19:57:45.998Z",
+    "summary": "Palantir Technologies (PLTR)는 정부 기관 및 상업 고객을 위한 데이터 통합, 대규모 분석 및 운영 의사 결정을 지원하는 소프트웨어 플랫폼을 구축합니다. 최근 2026년 3분기 매출이 전년 동기 대비 96% 급증했으며, 특히 미국 상업 부문에서 강력한 성장을 보였습니다. 공동 창업자 Peter Thiel이 1.22억 달러 상당의 주식을 매입한 것으로 알려져 투자자 신뢰를 높였습니다. 그러나 높은 밸류에이션과 AI 시장 내 경쟁 심화는 여전히 주요 위험 요인으로 지적됩니다.",
+    "sentimentScore": 0.7,
+    "investmentRating": "Buy"
+  },
+  {
     "id": "report-1795951904343",
     "title": "마이크론 테크놀로지(MU): AI 메모리 시장의 핵심 플레이어, 변동성 속 잠재적 가치와 리스크 분석",
     "ticker": "MU",
@@ -988,15 +998,5 @@
     "summary": "SK하이닉스는 최근 AI 산업 수익성 우려, 외국인 대량 매도, 중국 경쟁사 기술 진전 소식 등으로 인해 7거래일 연속 급락하며 시장의 핵심 이슈로 부상했습니다. 다만, HBM 시장 선도와 견조한 3분기 실적 전망은 긍정적 요인으로 작용합니다.",
     "sentimentScore": -0.7,
     "investmentRating": "Buy"
-  },
-  {
-    "id": "report-1791966294479",
-    "title": "Alaunos Therapeutics (TCRT): 벨라리스 인수와 대규모 자금 조달을 통한 변혁적 전환점 분석",
-    "ticker": "TCRT",
-    "market": "US",
-    "timestamp": "2026-10-14T08:24:54.479Z",
-    "summary": "Alaunos Therapeutics (TCRT)는 고형암 치료를 위한 TCR T-세포 치료제 개발에 주력하는 임상 단계의 면역항암제 전문 바이오 제약 회사입니다. 최근 폐동맥 고혈압 치료제 파이프라인을 보유한 벨라리스 테라퓨틱스를 인수하고 3억 5천만 달러 규모의 사모 발행을 완료하며 주목받고 있습니다.",
-    "sentimentScore": 0.9,
-    "investmentRating": "Hold"
   }
 ]
