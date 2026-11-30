@@ -2,11 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://financebot-omega.vercel.app/</loc>
-    <lastmod>2026-11-29T19:57:46.470Z</lastmod>
+    <lastmod>2026-11-30T02:27:25.917Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   
+  <url>
+    <loc>https://financebot-omega.vercel.app/report/report-1796005645359</loc>
+    <lastmod>2026-11-30T02:27:25.359Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://financebot-omega.vercel.app/report/report-1795982265998</loc>
     <lastmod>2026-11-29T19:57:45.998Z</lastmod>
@@ -598,12 +604,6 @@
   <url>
     <loc>https://financebot-omega.vercel.app/report/report-1792061645717</loc>
     <lastmod>2026-10-15T10:54:05.717Z</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://financebot-omega.vercel.app/report/report-1792034231070</loc>
-    <lastmod>2026-10-15T03:17:11.070Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
